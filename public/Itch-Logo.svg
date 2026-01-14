@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 23.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 77.7 30" style="enable-background:new 0 0 77.7 30;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;}
+	.st1{filter:url(#Adobe_OpacityMaskFilter);}
+	.st2{fill-rule:evenodd;clip-rule:evenodd;fill:#FFFFFF;}
+	.st3{mask:url(#mask-2_1_);fill-rule:evenodd;clip-rule:evenodd;}
+	.st4{filter:url(#Adobe_OpacityMaskFilter_1_);}
+	.st5{mask:url(#mask-4_1_);fill-rule:evenodd;clip-rule:evenodd;}
+	.st6{filter:url(#Adobe_OpacityMaskFilter_2_);}
+	.st7{mask:url(#mask-6_1_);fill-rule:evenodd;clip-rule:evenodd;}
+</style>
+<title>Desktop Header</title>
+<desc>Created with Sketch.</desc>
+<g id="FINAL-DESIGN-">
+	<g transform="translate(-53.000000, -24.000000)">
+		<g id="Desktop-Header-No-background" transform="translate(0.000000, -11.000000)">
+			<g id="ITCH-LOGO-BLACK" transform="translate(53.000000, 35.000000)">
+				<path id="Fill-1" class="st0" d="M7.6,7.5c0.3,0,0.6,0.3,0.6,0.6v20.7c0,0.3-0.3,0.6-0.6,0.6h-7c-0.3,0-0.6-0.3-0.6-0.6V8.1
+					c0-0.3,0.3-0.6,0.6-0.6H7.6z"/>
+				<path id="Fill-3" class="st0" d="M24.5,7.2c0.4,0,0.6,0.2,0.6,0.6l-0.5,4c0,0.3-0.3,0.6-0.6,0.6h-2.6v16.4
+					c0,0.3-0.3,0.6-0.6,0.6h-7.2c-0.3,0-0.6-0.3-0.6-0.6V12.4h-2.3c-0.3,0-0.6-0.2-0.6-0.6v-4c0-0.4,0.3-0.6,0.6-0.6H13V1.3
+					c0-0.3,0.3-0.5,0.6-0.6L20.8,0c0.3,0,0.6,0.3,0.6,0.6v6.6H24.5z"/>
+				<g id="Group-7" transform="translate(23.903226, 6.250000)">
+					<g id="Clip-6">
+					</g>
+					<defs>
+						<filter id="Adobe_OpacityMaskFilter" filterUnits="userSpaceOnUse" x="0.3" y="0" width="20.1" height="23.7">
+							<feColorMatrix  type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+						</filter>
+					</defs>
+					<mask maskUnits="userSpaceOnUse" x="0.3" y="0" width="20.1" height="23.7" id="mask-2_1_">
+						<g class="st1">
+							<polygon id="path-1_1_" class="st2" points="0.3,0 20.4,0 20.4,23.8 0.3,23.8 							"/>
+						</g>
+					</mask>
+					<path id="Fill-5" class="st3" d="M20.4,20.7c0.1,0.2,0,0.5-0.2,0.7c-2.2,1.4-5.2,2.3-7.5,2.3C5.2,23.8,0.3,19,0.3,11.9
+						S5.2,0,12.6,0c2.3,0,5.3,0.9,7.5,2.3c0.2,0.2,0.4,0.5,0.2,0.7L18,8c-0.2,0.3-0.4,0.5-0.7,0.2c-1-0.7-2.6-1.2-3.9-1.2
+						c-3,0-4.9,1.9-4.9,4.8s2,4.8,4.9,4.8c1.3,0,2.9-0.5,3.9-1.2c0.3-0.2,0.6-0.1,0.7,0.2L20.4,20.7z"/>
+				</g>
+				<g id="Group-10" transform="translate(45.919355, 0.000000)">
+					<g id="Clip-9">
+					</g>
+					<defs>
+						<filter id="Adobe_OpacityMaskFilter_1_" filterUnits="userSpaceOnUse" x="0.3" y="0.1" width="21.5" height="29.7">
+							<feColorMatrix  type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+						</filter>
+					</defs>
+					<mask maskUnits="userSpaceOnUse" x="0.3" y="0.1" width="21.5" height="29.7" id="mask-4_1_">
+						<g class="st4">
+							<polygon id="path-3_1_" class="st2" points="0.3,0.1 21.8,0.1 21.8,29.8 0.3,29.8 							"/>
+						</g>
+					</mask>
+					<path id="Fill-8" class="st5" d="M8.1,0.1c0.3,0,0.6,0.3,0.6,0.6V9c1.1-1.4,3.1-2.3,5.3-2.3c4.9,0,7.8,2.8,7.8,7.5v14.9
+						c0,0.3-0.3,0.6-0.6,0.6H14c-0.3,0-0.6-0.3-0.6-0.6V16.3c0-1.6-0.7-2.6-2-2.6c-2.3,0-2.7,2.3-2.7,2.3v13.1
+						c0,0.3-0.3,0.6-0.6,0.6H0.9c-0.3,0-0.6-0.3-0.6-0.6V0.7c0-0.3,0.3-0.6,0.6-0.6H8.1z"/>
+				</g>
+				<g id="Group-13" transform="translate(68.564516, 21.250000)">
+					<g id="Clip-12">
+					</g>
+					<defs>
+						<filter id="Adobe_OpacityMaskFilter_2_" filterUnits="userSpaceOnUse" x="0.4" y="0.2" width="8.8" height="8.6">
+							<feColorMatrix  type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+						</filter>
+					</defs>
+					<mask maskUnits="userSpaceOnUse" x="0.4" y="0.2" width="8.8" height="8.6" id="mask-6_1_">
+						<g class="st6">
+							<polygon id="path-5_1_" class="st2" points="0.4,0.2 9.1,0.2 9.1,8.7 0.4,8.7 							"/>
+						</g>
+					</mask>
+					<path id="Fill-11" class="st7" d="M9.1,4.4c0,2.4-2,4.3-4.4,4.3S0.4,6.8,0.4,4.4s2-4.3,4.4-4.3S9.1,2.1,9.1,4.4"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>
